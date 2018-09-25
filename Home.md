@@ -1,5 +1,5 @@
 ## APopups-Gallery
-Current version: 1.0.3 beta
+Current version: 1.0.4 beta
 
 ## Before starting
 Before using, you need to know about vuejs and vue's single-file component development
